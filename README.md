@@ -1,3 +1,5 @@
+![Royal blue document page icon with a folded corner, three bars and a gold bookmark ribbon on a pale flat background](docs/images/banner.png)
+
 <div align="center">
 
 <img src="web/public/logo.svg" width="84" alt="ARTEX logo" />
